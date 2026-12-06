@@ -3,7 +3,11 @@
 
 ### Aspiring AI Engineer | Building Intelligent Solutions
 
-I'm an Information Technology graduate specializing in Artificial Intelligence, interested in building practical AI applications and exploring emerging AI technologies.
+I'm an Information Technology graduate specializing in Artificial Intelligence from King Saud University, with First-Class Honors. I'm interested in building practical AI applications and exploring emerging AI technologies.
+
+### 🎓 Education
+**B.Sc. in Information Technology — Artificial Intelligence Track**  
+King Saud University | First-Class Honors | GPA: 4.8/5
 
 ### 🤖 Technical Interests
 - Artificial Intelligence & Machine Learning
@@ -23,24 +27,12 @@ Rebuilding **Saudi Compliance AI** from scratch while developing my skills in AI
 - Git & GitHub
 - SQL
 
+### 🌟 Featured Projects
+- **Saudi Compliance AI** — AI-powered assistant for Saudi labor regulations.
+- **Saudi Consumer Rights Assistant** — RAG-based assistant for understanding consumer rights in Saudi Arabia.
+
 ### 🎯 My Goal
 To build, evaluate, secure, and deploy reliable AI systems that solve real-world problems.
 
 ### 📫 Connect With Me
 [LinkedIn](https://www.linkedin.com/in/deem-alshaye-2555402b1)
-
-
-<!--
-**deemalshayee/deemalshayee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
