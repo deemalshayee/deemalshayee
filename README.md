@@ -34,5 +34,7 @@ Rebuilding **Saudi Compliance AI** from scratch while developing my skills in AI
 ### 🎯 My Goal
 To build, evaluate, secure, and deploy reliable AI systems that solve real-world problems.
 
+
 ### 📫 Connect With Me
-[LinkedIn](https://www.linkedin.com/in/deem-alshaye-2555402b1)
+- LinkedIn: [Deem Alshaye](https://www.linkedin.com/in/deem-alshaye-2555402b1)
+- Email: deemalshayee@gmail.com
